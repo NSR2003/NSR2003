@@ -15,7 +15,7 @@
 
 ---
 
-## `whoami`
+## `who am I`
 
 I'm Supreeth, a developer interested in the intersection of **frontend engineering and design**.
 
